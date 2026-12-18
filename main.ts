@@ -9,4 +9,4 @@ const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(outputDir, { recursive: true });
 copyFileSync(join(sourceDir, "POSTS.json"), join(outputDir, "POSTS.json"));
-console.log("posts list copied");
+console.log("boost-x posts list copied");
